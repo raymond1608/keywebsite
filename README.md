@@ -1,0 +1,2 @@
+nama : raymond 
+alamat : sentani
